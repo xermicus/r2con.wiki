@@ -1,5 +1,5 @@
-# I Request
+# I'd like to get
 ...
 
-# I offer
+# I'd like to give
 ...
