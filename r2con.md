@@ -1,8 +1,10 @@
 # General information
 Please refer to the [official conf website](https://www.radare.org/con/2018/) for the following informations:
-* Where
-* When
-* Schedule
+* [Where](https://rada.re/map)
+* When 
+* [Schedule](https://www.radare.org/con/2018/schedule.html)
+* And more
+
 
 # Traveling
 ## How to get from the airport to the city (your hotel)
