@@ -19,7 +19,7 @@ We use the Metro L1 to station "Glòries" which works fine.
 
 # Competitions
 ## General information
-Please refer to the [official conf website](https://www.radare.org/con/2018/competitions.html) for an overview.
+Please refer to the [official conf website](https://www.radare.org/con/2018/competitions.html) for an overview. r2competitions chat: https://t.me/r2con2018competitions
 
 ## r2wars bots using r2 only (2con 2017 mode):
 For developing and debugging purpose I use the following script (linux/bash, assuming 32bit x86):
