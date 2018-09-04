@@ -1,14 +1,19 @@
 Welcome to the r2wiki!
 
 # General information
-Please refer to the conf website [https://www.radare.org/con/2018/] for the following informations:
+Please refer to the [official conf website](https://www.radare.org/con/2018/) for the following informations:
 * Where
 * When
 * Schedule
 
+# Traveling
+## From/To Airport
+* Using various taxi options (including uber and mytaxi) seems to cost around 30€ ~ 50€
+* Using 
+
 # Competitions
 ## General information
-Please refer to the conf website [https://www.radare.org/con/2018/competitions.html] for an overview.
+Please refer to the [official conf website](https://www.radare.org/con/2018/competitions.html) for an overview.
 
 ## r2wars bots using r2 only (2con 2017 mode):
 For developing and debugging purpose I use the following script (linux/bash, assuming 32bit x86):
