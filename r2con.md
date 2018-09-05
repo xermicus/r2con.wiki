@@ -41,3 +41,10 @@ With this you don't even need to understand anything about radare2 at all: Just 
 
 # Food and restaurant hints
 - [Seafood] [La Paradeta](https://goo.gl/maps/kXgbJykw5PG2) near Parc de la Ciutadella
+
+# What to bring to the Trainings/Hackathon
+- Laptop, OS dependent on the trainings you are attending. If in doubt: most things will work in any popular linux distro, a Linux VM should also do it for most of the stuff.
+- You are welcome to bring some of your hacking gear, exotic hardware and whatnot fits in
+- If you have bring some cool stickers to exchange with other attendees
+- Power Strips and WiFi will be provided, no need for bringing your own networking equipment
+- TODO: Coffee? Will it be provided or is it best to get before the training (there are nearby càfes and a starbucks)
