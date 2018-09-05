@@ -20,6 +20,7 @@ Please refer to the [official conf website](https://www.radare.org/con/2018/) fo
 Additional hints:
 * Using various taxi options (including uber and mytaxi) seems to cost around 30€ ~ 50€
 * I was unable to get a T-10 Ticket at the airport T1 metro station, even though we explicitly asked for it. But you can get it basically anywhere else. In that case it's recommended to buy an single ticket to the city and the buy the T-10 there (no need to buy a T50/30 ticket unless you plan to travel a LOT. T-10 should be sufficient if you attend conference only).
+* Awesome bike rental with perfect and strict service near Carrer Escudellers, Carrer Ample, Carrer d'Ataulf: https://www.greenbikesbarcelona.com/
 ## To the r2con
 ### Public transport
 We use the Metro L1 to station "Glòries" which works fine.
