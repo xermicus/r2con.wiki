@@ -1,7 +1,7 @@
 # General information
 Please refer to the [official conf website](https://www.radare.org/con/2018/) for the following informations:
 * [Where](https://rada.re/map)
-* When 
+* When
 * [Schedule](https://www.radare.org/con/2018/schedule.html)
 * And more
 
@@ -23,7 +23,8 @@ some big "supermarkets" have free parking:
 - Heron City
 - La Illa
 - GranVia2
-
+## Safety concern
+Barcelona is considered as a safe city. Like in any bigger city watch out for pickpockers in public transport and heavily crowded areas.
 # Competitions
 ## General information
 Please refer to the [official conf website](https://www.radare.org/con/2018/competitions.html) for an overview. r2competitions chat: https://t.me/r2con2018competitions
