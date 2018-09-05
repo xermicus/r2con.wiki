@@ -1,3 +1,9 @@
+[General Information](https://github.com/xermicus/r2con/wiki/r2con#general-information)
+[Traveling](https://github.com/xermicus/r2con/wiki/r2con#traveling)
+[Food and restaurant hints](https://github.com/xermicus/r2con/wiki/r2con#food-and-restaurant-hints)
+[What to bring to the traings/hackathon](https://github.com/xermicus/r2con/wiki/r2con#what-to-bring-to-the-trainingshackathon)
+[Competitions](https://github.com/xermicus/r2con/wiki/r2con#competitions)
+
 # General information
 Please refer to the [official conf website](https://www.radare.org/con/2018/) for the following informations:
 * [Where](https://rada.re/map)
@@ -25,6 +31,17 @@ some big "supermarkets" have free parking:
 - GranVia2
 ## Safety concern
 Barcelona is considered as a safe city. Like in any bigger city watch out for pickpockers in public transport and heavily crowded areas.
+
+# Food and restaurant hints
+- [Seafood] [La Paradeta](https://goo.gl/maps/kXgbJykw5PG2) near Parc de la Ciutadella
+
+# What to bring to the Trainings/Hackathon
+- Laptop, OS dependent on the trainings you are attending. If in doubt: most things will work in any popular linux distro, a Linux VM should also do it for most of the stuff.
+- You are welcome to bring some of your hacking gear, exotic hardware and whatnot fits in
+- If you have bring some cool stickers to exchange with other attendees
+- Power Strips and WiFi will be provided, no need for bringing your own networking equipment
+- TODO: Coffee? Will it be provided or is it best to get before the training (there are nearby càfes and a starbucks)
+
 # Competitions
 ## General information
 Please refer to the [official conf website](https://www.radare.org/con/2018/competitions.html) for an overview. r2competitions chat: https://t.me/r2con2018competitions
@@ -38,13 +55,3 @@ echo "aei;aeim;waf  @ 100; aer PC=100; aer SP=SP+100qq;Vpp"
 radare2 -a x86 -b 32 malloc://1024
 ```
 With this you don't even need to understand anything about radare2 at all: Just copy-paste the output from the echo line into the freshly started radare2 prompt and you can step/debug it by pressing "s". Usage: Set the Filename of your warrior source code as parameter $1.
-
-# Food and restaurant hints
-- [Seafood] [La Paradeta](https://goo.gl/maps/kXgbJykw5PG2) near Parc de la Ciutadella
-
-# What to bring to the Trainings/Hackathon
-- Laptop, OS dependent on the trainings you are attending. If in doubt: most things will work in any popular linux distro, a Linux VM should also do it for most of the stuff.
-- You are welcome to bring some of your hacking gear, exotic hardware and whatnot fits in
-- If you have bring some cool stickers to exchange with other attendees
-- Power Strips and WiFi will be provided, no need for bringing your own networking equipment
-- TODO: Coffee? Will it be provided or is it best to get before the training (there are nearby càfes and a starbucks)
