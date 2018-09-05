@@ -1,8 +1,8 @@
-[General Information](https://github.com/xermicus/r2con/wiki/r2con#general-information)
-[Traveling](https://github.com/xermicus/r2con/wiki/r2con#traveling)
-[Food and restaurant hints](https://github.com/xermicus/r2con/wiki/r2con#food-and-restaurant-hints)
-[What to bring to the traings/hackathon](https://github.com/xermicus/r2con/wiki/r2con#what-to-bring-to-the-trainingshackathon)
-[Competitions](https://github.com/xermicus/r2con/wiki/r2con#competitions)
+- [General Information](https://github.com/xermicus/r2con/wiki/r2con#general-information)
+- [Traveling](https://github.com/xermicus/r2con/wiki/r2con#traveling)
+- [Food and restaurant hints](https://github.com/xermicus/r2con/wiki/r2con#food-and-restaurant-hints)
+- [What to bring to the traings/hackathon](https://github.com/xermicus/r2con/wiki/r2con#what-to-bring-to-the-trainingshackathon)
+- [Competitions](https://github.com/xermicus/r2con/wiki/r2con#competitions)
 
 # General information
 Please refer to the [official conf website](https://www.radare.org/con/2018/) for the following informations:
